@@ -1,11 +1,11 @@
 ---
-title: Open source tools from SvarogLab
-description: The tools SvarogLab publishes as open source. The Windows ssh-agent and Credential Manager in WSL2, an offline root CA on a YubiKey, Google Cloud DNS from YAML, and KRR as one binary.
+title: SvarogLab, IT consulting and open source tools
+description: SvarogLab provides IT consulting services and publishes its tools as open source. The Windows ssh-agent and Credential Manager in WSL2, an offline root CA on a YubiKey, Google Cloud DNS from YAML, and KRR as one binary.
 image: relay.png
 ---
 
-SvarogLab publishes some of the tools it builds for its own work. Each does one job and comes as prebuilt binaries for
-amd64 and arm64.
+SvarogLab provides IT consulting services. Some of the tools it builds for its own work are open source, and this site
+is their guide. Each does one job and comes as prebuilt binaries for amd64 and arm64.
 
 ## Windows and WSL2
 
