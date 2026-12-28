@@ -1,10 +1,11 @@
 ---
-title: Small tools for WSL, Kubernetes, DNS and offline PKI
-description: Open source command-line tools and services in Rust. The Windows ssh-agent and Credential Manager in WSL2, an offline root CA on a YubiKey, Google Cloud DNS from YAML, and KRR as one binary.
+title: Open source tools from SvarogLab
+description: The tools SvarogLab publishes as open source. The Windows ssh-agent and Credential Manager in WSL2, an offline root CA on a YubiKey, Google Cloud DNS from YAML, and KRR as one binary.
 image: relay.png
 ---
 
-Each of these does one job, comes as prebuilt binaries for amd64 and arm64, and says plainly what it does not do.
+SvarogLab publishes some of the tools it builds for its own work. Each does one job and comes as prebuilt binaries for
+amd64 and arm64.
 
 ## Windows and WSL2
 
