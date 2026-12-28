@@ -1,5 +1,5 @@
 ---
-title: SvarogLab, IT consulting and open source tools
+title: SvarogLab, IT consulting services
 description: SvarogLab provides IT consulting services and publishes its tools as open source. The Windows ssh-agent and Credential Manager in WSL2, an offline root CA on a YubiKey, Google Cloud DNS from YAML, and KRR as one binary.
 image: relay.png
 ---
