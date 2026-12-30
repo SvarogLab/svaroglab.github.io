@@ -1,6 +1,6 @@
 ---
 title: Google Cloud DNS from YAML, as a command or a Kubernetes controller
-description: Keep Google Cloud DNS zones in Git as YAML. Preview the diff, apply it from the command line, or let a controller in Kubernetes converge the zones when a ConfigMap changes.
+description: Keep Google Cloud DNS zones in Git as YAML. Preview the diff and apply it from the command line, or let a controller in Kubernetes apply every change.
 ---
 
 [SvarogLab dnscontrol](https://github.com/SvarogLab/dnscontrol) makes Google Cloud DNS match a directory of YAML

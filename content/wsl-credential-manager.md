@@ -1,6 +1,6 @@
 ---
 title: Share gh and glab logins between Windows and WSL2
-description: Run a Secret Service in WSL2 that keeps secrets in the Windows Credential Manager, so gh, glab and other Linux applications use the same login as Windows. No gnome-keyring, no plaintext tokens.
+description: A Secret Service for WSL2 that keeps secrets in the Windows Credential Manager. gh and glab share one login with Windows, without plaintext tokens.
 image: relay.png
 ---
 
