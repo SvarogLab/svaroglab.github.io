@@ -1,6 +1,6 @@
 ---
 title: An offline root CA on a YubiKey
-description: Create a root CA whose private key is generated on a YubiKey, sign an intermediate CSR for OpenBao or Vault, and publish a CRL, with one command-line tool for Windows and Linux.
+description: Generate a root CA key on a YubiKey, sign an intermediate CSR for OpenBao or Vault, and publish a CRL, with one command-line tool for Windows and Linux.
 ---
 
 [yubica](https://github.com/SvarogLab/yubica) keeps a root CA on a YubiKey. The device generates the key and never

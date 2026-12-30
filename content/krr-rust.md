@@ -1,6 +1,6 @@
 ---
 title: "KRR as a single binary: Kubernetes requests and limits from Prometheus"
-description: A Rust port of Robusta's Kubernetes Resource Recommender. One static binary without Python reads usage from Prometheus and suggests CPU and memory requests and limits.
+description: "A Rust port of Robusta's KRR: one static binary, without Python, that reads usage from Prometheus and suggests CPU and memory requests and limits."
 ---
 
 [krr](https://github.com/SvarogLab/krr) reads the CPU and memory your workloads really used from Prometheus, and tells
