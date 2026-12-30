@@ -9,6 +9,7 @@ codeFences = false
 
 [params]
 repo = "https://github.com/SvarogLab"
+footer = "The tools are open source; each repository has its license. Not affiliated with Microsoft, GitHub, GitLab, Yubico, Google or Robusta."
 
 [[menus.main]]
 name = "ssh-agent in WSL"
