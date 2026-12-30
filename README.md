@@ -1,7 +1,9 @@
 # svaroglab.github.io
 
 The site of [SvarogLab](https://github.com/SvarogLab), <https://svaroglab.com>, built with [Hugo](https://gohugo.io).
-Pages are in `content/`, the one template is `layouts/all.html`.
+Pages are in `content/`, the one template is `layouts/all.html`. The
+[slipmesh site](https://github.com/slipmesh/slipmesh.github.io) uses the same template, styles and workflow: change them
+in both repositories. What differs between the sites is in `hugo.toml` and `content/`.
 
 ## Preview
 

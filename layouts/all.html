@@ -14,7 +14,7 @@
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ .Description }}">
 <meta property="og:url" content="{{ .Permalink }}">
-{{- with .Params.image }}
+{{- with or .Params.image site.Params.image }}
 <meta property="og:image" content="{{ . | absURL }}">
 <meta name="twitter:card" content="summary_large_image">
 {{- end }}
@@ -22,7 +22,7 @@
 </head>
 <body>
 <header>
-<a class="name" href="{{ "/" | relURL }}">SvarogLab</a>
+<a class="name" href="{{ "/" | relURL }}">{{ site.Title }}</a>
 <nav>
 {{- range site.Menus.main }}
 <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
@@ -34,6 +34,6 @@
 <h1>{{ .Title }}</h1>
 {{ .Content }}
 </main>
-<footer>The tools are open source; each repository has its license. Not affiliated with Microsoft, GitHub, GitLab, Yubico, Google or Robusta.</footer>
+<footer>{{ site.Params.footer }}</footer>
 </body>
 </html>
